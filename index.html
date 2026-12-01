@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111613">
+    <meta name="description" content="Portfólio de desenvolvimento de software. Conheça experiências, projetos e formação.">
+    <title>Portfólio — Desenvolvedor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <a class="wordmark" href="index.html#inicio" aria-label="Voltar ao portfólio"><span class="wordmark-name" data-person="name"></span><span class="wordmark-dot">.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir navegação" aria-controls="main-nav" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#formacao">Formação</a>
+        <a class="nav-button" data-contact="email" href="#contato">E-mail <span aria-hidden="true">↗</span></a>
+        <div class="social-links social-links-header" id="header-social-links" aria-label="Redes sociais"></div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span><span data-person="availability"></span></p>
+          <h1><span data-person="name"></span><span class="accent">.</span></h1>
+          <p class="hero-role" data-person="role"></p>
+          <p class="hero-summary" data-person="summary"></p>
+          <div class="hero-highlights" id="hero-highlights" aria-label="Áreas de atuação"></div>
+          <div class="hero-actions">
+            <a class="button" href="#projetos">Ver projetos <span aria-hidden="true">↓</span></a>
+            <a class="contact-button" data-contact="email" href="#contato">nicolasfranknsampaio@gmail.com <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="hero-aside" aria-label="Localização e links de contato">
+          <span class="aside-index">01 / SOBRE</span>
+          <div class="location-mark" aria-hidden="true">⌖</div>
+          <p class="aside-label">ONDE ESTOU</p>
+          <p class="aside-value" data-person="location"></p>
+          <div class="aside-rule"></div>
+          <p class="aside-label">ME ENCONTRE</p>
+          <div class="social-links" id="social-links"></div>
+        </aside>
+        <div class="hero-bottom" aria-hidden="true"><span>PORTFÓLIO · 2026</span><span>EXPLORAR ↓</span></div>
+      </section>
+
+      <section class="content-section projects-section" id="projetos">
+        <div class="section-shell">
+          <div class="section-heading">
+            <div><p class="eyebrow">01 — TRABALHO NA PRÁTICA</p><h2>Projetos<span class="accent">.</span></h2></div>
+            <p class="section-intro">Veja o que construí, as decisões por trás e os resultados de cada projeto.</p>
+          </div>
+          <div class="filter-bar" id="project-filters" aria-label="Filtrar projetos por categoria"></div>
+          <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="content-section section-shell" id="experiencia">
+        <div class="section-heading">
+          <div><p class="eyebrow">02 — TRAJETÓRIA</p><h2>Experiência<span class="accent">.</span></h2></div>
+          <p class="section-intro">Responsabilidades, ferramentas e contexto do meu trabalho.</p>
+        </div>
+        <div class="experience-list" id="experience-list"></div>
+      </section>
+
+      <section class="content-section section-shell" id="formacao">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 — APRENDIZADO</p><h2>Formação<span class="accent">.</span></h2></div>
+          <p class="section-intro">Conhecimento construído na prática e aprofundado ao longo do tempo.</p>
+        </div>
+        <div class="education-grid" id="education-grid"></div>
+      </section>
+
+      <section class="contact-section section-shell" id="contato">
+        <div class="contact-copy"><h2>Tem uma ideia?<br><span>Vamos conversar.</span></h2></div>
+        <div class="contact-actions">
+          <a class="contact-button" data-contact="email" href="#contato">E-mail <span aria-hidden="true">↗</span></a>
+          <div class="social-links contact-social-links" id="contact-social-links" aria-label="Redes sociais"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <div class="footer-top"><p>Feito com curiosidade e café.</p><span data-person="location"></span></div>
+      <div class="skills-heading"><p class="eyebrow">FERRAMENTAS DO DIA A DIA</p><span>COMPETÊNCIAS</span></div>
+      <div class="skills-grid" id="skills-grid"></div>
+      <div class="footer-bottom"><span>© <span id="current-year"></span> <span data-person="name"></span></span><a href="#inicio">Voltar ao topo ↑</a><span>PROJETADO POUCO A POUCO</span></div>
+    </footer>
+    <div class="load-error" id="load-error" role="alert" hidden></div>
+  </body>
+</html>

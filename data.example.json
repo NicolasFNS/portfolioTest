@@ -1,0 +1,68 @@
+{
+  "person": {
+    "name": "nome",
+    "role": "cargo",
+    "availability": "disponibilidade",
+    "summary": "resumo/apresentação",
+    "location": "cidade, estado · país",
+    "email": "",
+    "socials": [
+      { "label": "plataforma1", "url": "https://platforma1.com" },
+      { "label": "plataforma2", "url": "https://platforma2.com" }
+    ]
+  },
+  "skills": [
+    { "category": "tipo", "items": ["itens"] },
+    { "category": "tipo2", "items": ["itens"] }
+  ],
+  "experiences": [
+    {
+      "role": "Desenvolvedor full-stack",
+      "company": "Nome da empresa",
+      "period": "2023 — atual",
+      "location": "Remoto",
+      "description": "Desenvolvimento de funcionalidades web do planejamento à entrega, colaborando com design e produto para criar soluções acessíveis e fáceis de manter.",
+      "tags": ["React", "Node.js", "PostgreSQL"]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "nome-do-projeto",
+      "name": "nome do projeto",
+      "category": "categoria do projeto",
+      "year": "ano",
+      "description": "descrição",
+      "image": "assets/imagem",
+      "imageAlt": "alt da imagem",
+      "demoUrl": "https://example.com/",
+      "repoUrl": "https://github.com/",
+      "objectives": [
+        "exemplo1",
+        "exemplo2"
+      ],
+      "technologies": ["tecnologia1", "tecnologia2"],
+      "decisions": [
+        { "title": "exemplo1", "description": "ex1" },
+        { "title": "exemplo2", "description": "ex2" }
+      ],
+      "apis": [
+        { "name": "API1", "description": "ex1", "method": "REST · JSON" },
+        { "name": "API2", "description": "ex2", "method": "REST · JSON" }
+      ],
+      "flows": [
+        { "title": "Adicionar uma despesa", "steps": ["p1", "p2"] },
+        { "title": "Explorar o mês", "steps": ["p1", "p2"] }
+      ],
+      "useCases": [
+        { "actor": "Pessoa usuária", "action": "Registrar uma despesa", "result": "A despesa aparece no histórico e no resumo do mês." },
+        { "actor": "Pessoa usuária", "action": "Filtrar por categoria", "result": "Encontra rapidamente os lançamentos relevantes." },
+        { "actor": "Pessoa usuária", "action": "Comparar períodos", "result": "Entende como os hábitos mudaram ao longo do tempo." }
+      ]
+    }
+  ],
+  "education": [
+    { "type": "FORMAÇÃO", "name": "Análise e Desenvolvimento de Sistemas", "institution": "Nome da instituição", "period": "2021 — 2023", "detail": "Tecnólogo · Concluído" },
+    { "type": "CERTIFICADO", "name": "Desenvolvimento Web Full Stack", "institution": "Plataforma de ensino", "period": "2024", "detail": "140 horas · Concluído" },
+    { "type": "CURSO", "name": "Acessibilidade para Web", "institution": "Plataforma de ensino", "period": "2023", "detail": "20 horas · Concluído" }
+  ]
+}

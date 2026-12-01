@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#e8e4d7"/>
+  <path d="M0 0H1200V760H0Z" fill="#e8e4d7"/>
+  <path d="M-50 150L1240 40M-40 318L1220 215M-60 488L1230 387M-30 655L1250 550" stroke="#d4d1c5" stroke-width="31"/>
+  <path d="M126 0L260 780M370 -30L500 780M640 -30L755 780M892 -30L1004 780M1100 -30L1210 780" stroke="#d5d2c5" stroke-width="25"/>
+  <path d="M120 239C180 194 242 279 321 232S445 212 501 273 619 304 675 252 780 203 833 250 935 312 1035 246" fill="none" stroke="#a2bc9e" stroke-width="7" stroke-dasharray="3 12" stroke-linecap="round"/>
+  <rect x="64" y="51" width="428" height="105" rx="10" fill="#fbfaf5"/>
+  <text x="94" y="94" fill="#be593a" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">DESCUBRA A CIDADE</text>
+  <text x="94" y="126" fill="#25352b" font-family="Arial,sans-serif" font-size="27" font-weight="700">Cultura no seu caminho.</text>
+  <g transform="translate(321 232)"><circle r="24" fill="#c95e3c" opacity=".18"/><circle r="12" fill="#c95e3c"/><circle r="4" fill="#fffaf4"/></g>
+  <g transform="translate(501 273)"><circle r="24" fill="#657f62" opacity=".18"/><circle r="12" fill="#657f62"/><circle r="4" fill="#fffaf4"/></g>
+  <g transform="translate(675 252)"><circle r="24" fill="#c95e3c" opacity=".18"/><circle r="12" fill="#c95e3c"/><circle r="4" fill="#fffaf4"/></g>
+  <g transform="translate(833 250)"><circle r="24" fill="#657f62" opacity=".18"/><circle r="12" fill="#657f62"/><circle r="4" fill="#fffaf4"/></g>
+  <g transform="translate(1035 246)"><circle r="24" fill="#c95e3c" opacity=".18"/><circle r="12" fill="#c95e3c"/><circle r="4" fill="#fffaf4"/></g>
+  <rect x="717" y="422" width="424" height="267" rx="12" fill="#fbfaf5"/>
+  <rect x="744" y="448" width="370" height="126" rx="8" fill="#d8e2d4"/>
+  <rect x="766" y="473" width="84" height="78" rx="3" fill="#b9c9b3"/>
+  <rect x="865" y="473" width="103" height="78" rx="3" fill="#e1b992"/>
+  <rect x="983" y="473" width="108" height="78" rx="3" fill="#a6bba3"/>
+  <text x="745" y="610" fill="#29392e" font-family="Arial,sans-serif" font-size="18" font-weight="700">Casa de Cultura Floresta</text>
+  <text x="745" y="636" fill="#7c877d" font-family="Arial,sans-serif" font-size="12">Exposição · 10 min daqui</text>
+  <rect x="1023" y="599" width="90" height="33" rx="16" fill="#23382c"/>
+  <text x="1041" y="620" fill="#fff" font-family="Arial,sans-serif" font-size="11">Explorar ↗</text>
+</svg>

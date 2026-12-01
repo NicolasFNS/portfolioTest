@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#dbe7db"/>
+  <circle cx="1020" cy="116" r="205" fill="#c5dac5"/>
+  <circle cx="140" cy="720" r="260" fill="#c7d9c7"/>
+  <rect x="114" y="92" width="972" height="575" rx="18" fill="#f9faf5" stroke="#d1d9cf" stroke-width="2"/>
+  <rect x="114" y="92" width="198" height="575" rx="18" fill="#1d3028"/>
+  <rect x="294" y="92" width="18" height="575" fill="#1d3028"/>
+  <circle cx="151" cy="139" r="14" fill="#bdd8ad"/>
+  <text x="177" y="145" fill="#f9faf5" font-family="Arial,sans-serif" font-size="17" font-weight="700">atlas.</text>
+  <rect x="142" y="195" width="133" height="36" rx="6" fill="#334c3f"/>
+  <circle cx="159" cy="213" r="5" fill="#bed9ad"/>
+  <text x="173" y="218" fill="#eff3ea" font-family="Arial,sans-serif" font-size="11">Visão geral</text>
+  <text x="157" y="269" fill="#a5b1a6" font-family="Arial,sans-serif" font-size="10">TRANSAÇÕES</text>
+  <text x="157" y="302" fill="#e1e9df" font-family="Arial,sans-serif" font-size="12">Lançamentos</text>
+  <text x="157" y="340" fill="#e1e9df" font-family="Arial,sans-serif" font-size="12">Categorias</text>
+  <text x="157" y="402" fill="#a5b1a6" font-family="Arial,sans-serif" font-size="10">PREFERÊNCIAS</text>
+  <text x="157" y="435" fill="#e1e9df" font-family="Arial,sans-serif" font-size="12">Configurações</text>
+  <text x="346" y="151" fill="#78827a" font-family="Arial,sans-serif" font-size="11">QUARTA-FEIRA, 12 DE MARÇO</text>
+  <text x="346" y="188" fill="#23352c" font-family="Arial,sans-serif" font-size="26" font-weight="700">Seu dinheiro, com clareza.</text>
+  <rect x="346" y="222" width="218" height="125" rx="9" fill="#e6eee2"/>
+  <text x="365" y="251" fill="#68796a" font-family="Arial,sans-serif" font-size="11">SALDO TOTAL</text>
+  <text x="365" y="292" fill="#26392d" font-family="Arial,sans-serif" font-size="28" font-weight="700">R$ 8.420</text>
+  <rect x="579" y="222" width="218" height="125" rx="9" fill="#f3eee1"/>
+  <text x="598" y="251" fill="#8c8066" font-family="Arial,sans-serif" font-size="11">RECEITAS</text>
+  <text x="598" y="292" fill="#3a392c" font-family="Arial,sans-serif" font-size="26" font-weight="700">R$ 5.800</text>
+  <rect x="812" y="222" width="242" height="125" rx="9" fill="#f1e7e1"/>
+  <text x="831" y="251" fill="#94786a" font-family="Arial,sans-serif" font-size="11">DESPESAS</text>
+  <text x="831" y="292" fill="#44352e" font-family="Arial,sans-serif" font-size="26" font-weight="700">R$ 2.140</text>
+  <rect x="346" y="371" width="435" height="245" rx="9" fill="#fff" stroke="#e9ece5"/>
+  <text x="367" y="402" fill="#35443a" font-family="Arial,sans-serif" font-size="14" font-weight="700">Despesas por mês</text>
+  <path d="M383 555 C427 524 451 541 491 482 S554 505 593 457 S650 467 688 433 S735 445 750 425" fill="none" stroke="#60856b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M383 555 C427 524 451 541 491 482 S554 505 593 457 S650 467 688 433 S735 445 750 425 L750 585 L383 585Z" fill="#dce9da" opacity=".7"/>
+  <path d="M380 584H750M380 540H750M380 496H750M380 452H750" stroke="#edf0eb"/>
+  <rect x="800" y="371" width="254" height="245" rx="9" fill="#fff" stroke="#e9ece5"/>
+  <text x="821" y="402" fill="#35443a" font-family="Arial,sans-serif" font-size="14" font-weight="700">Categorias</text>
+  <circle cx="927" cy="500" r="58" fill="none" stroke="#e7eee5" stroke-width="19"/>
+  <circle cx="927" cy="500" r="58" fill="none" stroke="#6b8c6b" stroke-width="19" stroke-dasharray="180 365" transform="rotate(-90 927 500)"/>
+  <circle cx="927" cy="500" r="58" fill="none" stroke="#c68e66" stroke-width="19" stroke-dasharray="90 365" stroke-dashoffset="-183" transform="rotate(-90 927 500)"/>
+  <text x="912" y="498" fill="#35443a" font-family="Arial,sans-serif" font-size="12" font-weight="700">4</text>
+  <text x="902" y="516" fill="#8b958b" font-family="Arial,sans-serif" font-size="9">grupos</text>
+  <text x="825" y="586" fill="#849084" font-family="Arial,sans-serif" font-size="10">Casa</text><circle cx="1018" cy="582" r="4" fill="#6b8c6b"/>
+</svg>

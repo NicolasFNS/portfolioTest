@@ -1,0 +1,82 @@
+{
+  "person": {
+    "name": "Nícolas Sampaio",
+    "role": "Desenvolvedor/Analista de dados",
+    "availability": "Disponível para novos projetos",
+    "summary": "Agente de tecnologia com experiência prática em Salesforce (Apex e Visualforce), administração de acessos e correção de dados em sistemas corporativos.",
+    "highlights": ["Salesforce · Apex e Visualforce", "Análise e qualidade de dados", "Sistemas corporativos"],
+    "location": "Fortaleza, CE · Brasil",
+    "email": "nicolasfranknsampaio@gmail.com",
+    "socials": [
+      { "label": "GitHub", "url": "https://github.com/NicolasFNS" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/nicolas-sampaio-b870b5289/" }
+    ]
+  },
+  "skills": [
+    { "category": "FRONT-END", "items": ["JavaScript", "TypeScript", "React", "HTML & CSS"] },
+    { "category": "BACK-END", "items": ["Node.js", "REST APIs", "MySQL", "Pandas","Python", "PHP"] },
+    { "category": "FERRAMENTAS", "items": ["Git & GitHub", "Docker", "Metodologias ágeis"] }
+  ],
+  "experiences": [
+    {
+      "role": "Estagiário de Desenvolvimento Salesforce",
+      "company": "Moldsoft Ltda.",
+      "period": "08/2023 — 01/2024",
+      "location": "Fortaleza, CE · Brasil",
+      "description": "Desenvolvimento de páginas lightning, queries e triggers em Salesforce.",
+      "tags": ["Apex", "Visualforce", "salesforce", "SOQL"]
+    },
+    {
+      "role": "Estagiário de Sistemas de TI Industrial",
+      "company": "Grendena S/A",
+      "period": "02/2025 — 02/2027",
+      "location": "Fortaleza, CE · Brasil",
+      "description": "Manutenção administrativa e do banco de dados de múltiplos sistemas industriais, atendimento N1 e gestão de acessos das unidades de Farroupilha, Sobral, Crato e Fortaleza.",
+      "tags": ["SQL", "Active Directory", "Corpia", "Agidesk", "Microsoft SQL Server", "Análise de dados"]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "commerce",
+      "name": "Eletro-commerce",
+      "category": ["E-commerce", "Front-end"],
+      "year": "2025",
+      "featured": true,
+      "role": "Desenvolvimento do projeto",
+      "outcome": "Protótipo de marketplace para simular uma experiência de compra.",
+      "description": "Uma experiência simples para simular um marketplace.",
+      "image": "assets/eletro-commerce.svg",
+      "imageAlt": "Prévia ilustrada de uma loja online de eletrônicos",
+      "demoUrl": "https://example.com/",
+      "repoUrl": "https://github.com/",
+      "objectives": [
+        "Reunir receitas e despesas em uma visão mensal clara.",
+        "Ajudar a identificar hábitos por categoria sem sobrecarregar a interface.",
+        "Criar uma experiência acessível em telas grandes e pequenas."
+      ],
+      "technologies": ["React", "TypeScript", "Node.js", "PostgreSQL", "Chart.js"],
+      "decisions": [
+        { "title": "Funcionalidades primeiro", "description": "Priorizei a implementação de funcionalidades essenciais como login, cadastro e navegação, design foi feito por IA e um amigo que não está envolvido no projeto." },
+        { "title": "Banco de dados SQL", "description": "Banco relacional para armazenamento e consulta eficiente dos dados, o que é necessário para a funcionalidade do projeto." },
+        { "title": "CSRF token", "description": "Aproveitei para aprender sobre tokens de sessão para autenticação." }
+      ],
+      "apis": [
+        { "name": "API de transações", "description": "Endpoints REST para listar, criar e categorizar lançamentos.", "method": "REST · JSON" },
+        { "name": "API de resumo", "description": "Agregações mensais para alimentar os cartões e gráficos do painel.", "method": "REST · JSON" }
+      ],
+      "flows": [
+        { "title": "Adicionar uma despesa", "steps": ["Abrir o formulário", "Preencher valor e categoria", "Validar os dados", "Salvar transação", "Atualizar o resumo"] },
+        { "title": "Explorar o mês", "steps": ["Escolher o período", "Carregar transações", "Agrupar por categoria", "Exibir gráficos e totais"] }
+      ],
+      "useCases": [
+        { "actor": "Pessoa usuária", "action": "Registrar uma despesa", "result": "A despesa aparece no histórico e no resumo do mês." },
+        { "actor": "Pessoa usuária", "action": "Filtrar por categoria", "result": "Encontra rapidamente os lançamentos relevantes." },
+        { "actor": "Pessoa usuária", "action": "Comparar períodos", "result": "Entende como os hábitos mudaram ao longo do tempo." }
+      ]
+    }
+  ],
+  "education": [
+    { "type": "FORMAÇÃO", "name": "Análise e Desenvolvimento de Sistemas", "institution": "Estácio de Sá", "period": "01/2024 — 12/2026", "detail": "Tecnólogo · Concluído" },
+    { "type": "CURSO TÉCNICO", "name": "Técnico em Informática", "institution": "EEEP Paulo Petrola", "period": "01/2021 — 12/2023", "detail": "Técnico · Concluído" }
+  ]
+}
