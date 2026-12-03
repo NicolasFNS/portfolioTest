@@ -45,33 +45,82 @@
       "role": "Desenvolvimento do projeto",
       "outcome": "Protótipo de marketplace para simular uma experiência de compra.",
       "description": "Uma experiência simples para simular um marketplace.",
-      "image": "assets/eletro-commerce.svg",
+      "image": "assets/catalogo.png",
       "imageAlt": "Prévia ilustrada de uma loja online de eletrônicos",
-      "demoUrl": "https://example.com/",
-      "repoUrl": "https://github.com/",
+      "demoUrl": "https://marketplace-production-62c17d4c.up.railway.app",
+      "repoUrl": "https://github.com/NicolasFNS/marketplace",
       "objectives": [
-        "Reunir receitas e despesas em uma visão mensal clara.",
-        "Ajudar a identificar hábitos por categoria sem sobrecarregar a interface.",
-        "Criar uma experiência acessível em telas grandes e pequenas."
+        "Implementar autenticação e permissões diferentes para compradores, vendedores e administradores.",
+        "Criar um catálogo de produtos integrado ao banco de dados.",
+        "Permitir que usuários gerenciem seus endereços e que vendedores administrem seus produtos.",
+        "Aplicar validações e proteções de segurança nos fluxos da aplicação."
       ],
-      "technologies": ["React", "TypeScript", "Node.js", "PostgreSQL", "Chart.js"],
+      "technologies": ["PHP", "MySQL", "JavaScript", "HTML & CSS", "Docker", "Railway"],
       "decisions": [
-        { "title": "Funcionalidades primeiro", "description": "Priorizei a implementação de funcionalidades essenciais como login, cadastro e navegação, design foi feito por IA e um amigo que não está envolvido no projeto." },
-        { "title": "Banco de dados SQL", "description": "Banco relacional para armazenamento e consulta eficiente dos dados, o que é necessário para a funcionalidade do projeto." },
-        { "title": "CSRF token", "description": "Aproveitei para aprender sobre tokens de sessão para autenticação." }
+        {
+          "title": "Controle de acesso por perfil",
+          "description": "Separei permissões de compradores, vendedores e administradores para controlar o acesso às funcionalidades."
+        },
+        {
+          "title": "Banco de dados relacional",
+          "description": "Usei MySQL para relacionar usuários, endereços e produtos e persistir os dados da aplicação."
+        },
+        {
+          "title": "Segurança das operações",
+          "description": "Utilizei consultas preparadas, hash de senhas, sessões e tokens CSRF nos fluxos que alteram dados."
+        },
+        {
+          "title": "Desenvolvimento e colaboração",
+          "description": "Implementei os fluxos da aplicação e a integração com o banco. A interface visual teve apoio de IA e de um colaborador externo."
+        }
       ],
       "apis": [
-        { "name": "API de transações", "description": "Endpoints REST para listar, criar e categorizar lançamentos.", "method": "REST · JSON" },
-        { "name": "API de resumo", "description": "Agregações mensais para alimentar os cartões e gráficos do painel.", "method": "REST · JSON" }
+        { 
+          "name": "Catálogo de produtos", 
+          "description": "Consulta os produtos ativos e retorna os dados em JSON para exibição na loja.", 
+          "method": "GET · JSON" 
+        },
+        { 
+          "name": "Gerenciamento de produtos",
+          "description": "Permite que vendedores autorizados criem, atualizem e excluam seus produtos.",
+          "method": "HTTP · JSON"
+        },
+        { 
+          "name": "Gerenciamento de endereços",
+          "description": "Lista e permite criar, editar, excluir e definir o endereço principal do usuário autenticado.",
+          "method": "POST · JSON"
+        }
       ],
       "flows": [
-        { "title": "Adicionar uma despesa", "steps": ["Abrir o formulário", "Preencher valor e categoria", "Validar os dados", "Salvar transação", "Atualizar o resumo"] },
-        { "title": "Explorar o mês", "steps": ["Escolher o período", "Carregar transações", "Agrupar por categoria", "Exibir gráficos e totais"] }
+        { 
+          "title": "Criar uma conta",
+          "steps": ["Preencher os dados da conta", "Escolher o perfil", "Informar os dados de endereço necessários", "Validar e salvar os dados"]
+        },
+        {
+          "title": "Publicar um produto",
+          "steps": ["Acessar o painel de vendedor", "Preencher os dados do produto", "Enviar uma imagem", "Salvar e consultar o produto no painel"]
+        },
+        {
+          "title": "Gerenciar endereços",
+          "steps": ["Abrir a área de endereços", "Adicionar ou editar um endereço", "Salvar as alterações", "Definir qual endereço será o principal"]
+        }
       ],
       "useCases": [
-        { "actor": "Pessoa usuária", "action": "Registrar uma despesa", "result": "A despesa aparece no histórico e no resumo do mês." },
-        { "actor": "Pessoa usuária", "action": "Filtrar por categoria", "result": "Encontra rapidamente os lançamentos relevantes." },
-        { "actor": "Pessoa usuária", "action": "Comparar períodos", "result": "Entende como os hábitos mudaram ao longo do tempo." }
+        {
+          "actor": "Comprador",
+          "action": "Manter seus endereços",
+          "result": "Pode consultar e atualizar os endereços associados à própria conta."
+        },
+        {
+          "actor": "Vendedor",
+          "action": "Cadastrar um produto",
+          "result": "O produto fica associado ao vendedor e pode ser exibido no catálogo quando estiver ativo."
+        },
+        {
+          "actor": "Administrador",
+          "action": "Gerenciar produtos",
+          "result": "Pode administrar o catálogo conforme as permissões do sistema."
+        }
       ]
     }
   ],
